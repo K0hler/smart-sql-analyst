@@ -4,6 +4,8 @@ __pycache__/
 *$py.class
 
 # Virtual environments
+developer_agent_prompts.md
+smart_sql_analyst_plan.md
 .venv/
 venv/
 env/
