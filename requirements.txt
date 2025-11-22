@@ -1,0 +1,10 @@
+langchain==0.1.16
+langchain-openai==0.1.6
+streamlit==1.32.2
+pandas==2.2.2
+sqlalchemy==2.0.29
+openai==1.14.3
+python-dotenv==1.0.1
+pydantic==2.6.4
+typing-extensions==4.10.0
+plotly==5.20.0
